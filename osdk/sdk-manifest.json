@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-871-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic8710",
+  "ontologySha256": "cc074e0ab9b7cac14ae6815b1c0f5c16895257ab7d588aac46b0c22de0f01f92",
+  "ontologyMetadataSha256": "ab4eefc9a84f8c7377e9550e6176472a761e0820df88520b85f07d3d5d12ab04",
+  "sdkTreeSha256": "82972432995df6de3fc822de0e3cf700ec2b6127fa58b0aead7009a1f1a7c1cb",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "d31e7e00388ddaafc7fb266c81965052eaab6d5fc9da24c357ac91a91077c835"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "66cc98be3bcc86565c027b3a113ce20bbcf7d161d00291b11f1aa2bf2ad4dd0a"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "1a6fac059f23ff22bf99ab9525b174a858be2baefb95ceff9ff14b2d60312ea3"
+    },
+    {
+      "path": "sdk/ontology/actions/finalizeIncidentResponse.ts",
+      "sha256": "79314fc4ebeeabdca7a4318a353b33e45e81ac4f96cec1f0fcf023745ec7f193"
+    },
+    {
+      "path": "sdk/ontology/actions/logMedicationAdministration.ts",
+      "sha256": "88a94971333fd71cd6ace0f6c2c476c2dbb3c4b9f5e893d7af698a0bec887cca"
+    },
+    {
+      "path": "sdk/ontology/actions/recordCareQualityMetric.ts",
+      "sha256": "09dc5b003c94625a367bf384278764fc0f2814984e25176f80b7bd653e047081"
+    },
+    {
+      "path": "sdk/ontology/actions/registerResidentIntake.ts",
+      "sha256": "2ec67cd3eb6e33261ba7d75bd71b3b1b29d2a4e19684a458cac03b85fa1d2cd9"
+    },
+    {
+      "path": "sdk/ontology/actions/screenNursingStaffCredential.ts",
+      "sha256": "d4057b7bfa2c8d87b6dce3c83e7330e7623ed7510349a8d1e5d3a65638bb0cc4"
+    },
+    {
+      "path": "sdk/ontology/actions/submitRegulatoryAssessment.ts",
+      "sha256": "32044c357b247b815c6cf493c9881786d34e5b6045ff7cdcc384b5c7db2b98c3"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "dee82adfc92ce018409b0456818061b86fadb5a294f754a1e3ab767595f89062"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "1acc75ff33f0ac70d488920eb5d6f511baf5271993b91f5957dd0dbabd630a4e"
+    },
+    {
+      "path": "sdk/ontology/objects/CareQualityMetric.ts",
+      "sha256": "f09bffd87e8c93056aa88d2c4486e05d8680ab85bde396bbf97e30f0116b3ff0"
+    },
+    {
+      "path": "sdk/ontology/objects/IncidentResponseRecord.ts",
+      "sha256": "2b632ba0bf822bf23d290e98a22521166b10d66beeceed048a0ca0d9e22915af"
+    },
+    {
+      "path": "sdk/ontology/objects/MedicationAdministrationLog.ts",
+      "sha256": "81441ff8788b46ed82fe746bd6bc7b3c697ba6e8337f77b3ddad755382f49dd1"
+    },
+    {
+      "path": "sdk/ontology/objects/NursingStaffCredential.ts",
+      "sha256": "e1d100c873516196799c3ff6defec2eee37eb5e1a55b1689c42642a33b3e8fbf"
+    },
+    {
+      "path": "sdk/ontology/objects/RegulatoryAssessment.ts",
+      "sha256": "6e80382c5b80190180d6c1a57b1e7c10223a50b9622e4c64390fcbec904132e3"
+    },
+    {
+      "path": "sdk/ontology/objects/ResidentIntakeRecord.ts",
+      "sha256": "b8f0d9393a39fd79a9fb9a9122f2bd4ef70c4605d69adc4aebc5ae0267db1db0"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
