@@ -1,11 +1,33 @@
 export const REPO_FULL_NAME = "cloud-itonami/app-itonami-cloud-itonami-isic-8710" as const;
 export const ONTOLOGY_RID = "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-871-v1" as const;
-export const ONTOLOGY_NAMESPACE = "cloud.itonami.residentialnursingcare" as const;
+export const ONTOLOGY_NAMESPACE = "cloud.itonami.isic8710" as const;
 export const ONTOLOGY_API_NAME = "cloudItonamiAppItonamiCloudItonamiIsic8710" as const;
-export const ONTOLOGY_DISPLAY_NAME = "Residential Nursing Care Facility Ontology" as const;
-export const ONTOLOGY_SUMMARY = "Ontology for ISIC Rev.5 8710 residential nursing care facilities covering resident intake, regulatory assessment, nursing-staff credential screening, medication administration, and incident-response f" as const;
-export const INTERFACE_API_NAME = "DomainGovernedArtifact" as const;
-export const SDK_PACKAGE_NAME = "@itonami/residential-nursing-care-osdk/1" as const;
+export const ONTOLOGY_DISPLAY_NAME = "ISIC-8710 Canonical Taxonomy" as const;
+export const ONTOLOGY_SUMMARY = "ISIC-8710: cloud-itonami-isic-8710" as const;
+export const INTERFACE_API_NAME = "gov.DomainGovernedArtifact" as const;
+export const CROSS_ONTOLOGY_MODE = true as const;
+export const ONTOLOGY_VERIFICATION_STATE = "confirmed" as const;
+export const CANONICAL_PARENT_OBJECT = "oac.BunruiTaikeiScheme" as const;
+export const CANONICAL_PARENT_INTERFACE = "oac.SangyoKeizaiBunrui" as const;
+export const IMPORTED_ONTOLOGY_REFS = ["west-manifest.governance-core (gov.DomainGovernedArtifact, gov.RepositoryAnchor)","itonami.oac.keisan.shushu (oac.BunruiTaikeiScheme)"] as const;
+export const CROSS_ONTOLOGY_LINKS = [
+  {
+    "apiName": "isic8710ToRepositoryAnchor",
+    "fromObject": "Isic8710SchemeEntry",
+    "targetObject": "gov.RepositoryAnchor",
+    "targetOntology": "west-manifest.governance-core",
+    "foreignKey": "repositoryAnchorId"
+  },
+  {
+    "apiName": "isic8710ToCanonicalParent",
+    "fromObject": "Isic8710SchemeEntry",
+    "targetObject": "oac.BunruiTaikeiScheme",
+    "targetOntology": "itonami.oac.keisan.shushu",
+    "foreignKey": "canonicalTargetId"
+  }
+] as const;
+export const MD_DOCS_INDEXED = 11 as const;
+export const SDK_PACKAGE_NAME = "@itonami/isic-8710-osdk/1" as const;
 export const GREEN_CROSS_ADR = "ADR-2608130100" as const;
 export const CREDENTIAL_CARDS_ADR = "ADR-0093" as const;
 export const RESERVED_YATAVERSE_PORT = 8788 as const;
@@ -17,37 +39,23 @@ export const GOVERNANCE_STATUSES = ["admitted", "passed", "recorded", "blocked"]
 export type GovernanceStatus = (typeof GOVERNANCE_STATUSES)[number];
 
 export const OBJECT_TYPE_PRIMARY_KEYS = {
-  "ResidentIntakeRecord": "entityId",
-  "RegulatoryAssessment": "entityId",
-  "NursingStaffCredential": "entityId",
-  "MedicationAdministrationLog": "entityId",
-  "IncidentResponseRecord": "entityId",
-  "CareQualityMetric": "entityId"
+  "Isic8710SchemeEntry": "schemeEntryId",
+  "Isic8710ConceptNode": "conceptNodeId",
+  "Isic8710CrosswalkEdge": "crosswalkEdgeId",
+  "Isic8710Receipt": "receiptId"
 } as const;
 export const ACTION_BINDINGS = {
-  "register-resident-intake": {
-    "objectType": "ResidentIntakeRecord",
-    "primaryKey": "entityId"
+  "confirm-taxonomy-scheme": {
+    "objectType": "Isic8710SchemeEntry",
+    "primaryKey": "schemeEntryId"
   },
-  "submit-regulatory-assessment": {
-    "objectType": "RegulatoryAssessment",
-    "primaryKey": "entityId"
+  "register-concept-node": {
+    "objectType": "Isic8710ConceptNode",
+    "primaryKey": "conceptNodeId"
   },
-  "screen-nursing-staff-credential": {
-    "objectType": "NursingStaffCredential",
-    "primaryKey": "entityId"
-  },
-  "log-medication-administration": {
-    "objectType": "MedicationAdministrationLog",
-    "primaryKey": "entityId"
-  },
-  "finalize-incident-response": {
-    "objectType": "IncidentResponseRecord",
-    "primaryKey": "entityId"
-  },
-  "record-care-quality-metric": {
-    "objectType": "CareQualityMetric",
-    "primaryKey": "entityId"
+  "record-crosswalk-edge": {
+    "objectType": "Isic8710CrosswalkEdge",
+    "primaryKey": "crosswalkEdgeId"
   }
 } as const;
 export type ActionApiName = keyof typeof ACTION_BINDINGS;
